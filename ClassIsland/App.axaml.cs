@@ -783,8 +783,12 @@ public partial class App : AppBase, IAppHost
             return;
         }
         var spanLoadingSettings = spanLaunching.StartChild("startup-loading-settings");
-        await GetService<SettingsService>().LoadSettingsAsync();
-        Settings = GetService<SettingsService>().Settings;
+
+        var settingsService = GetService<SettingsService>();
+        await settingsService.LoadSettingsAsync();
+        Settings = settingsService.Settings;
+
+        // ClassDelta: initialize UI language.
         ApplyUiLanguage(Settings.UiLanguage);
 
         Settings.PropertyChanged += (_, e) =>
@@ -794,6 +798,10 @@ public partial class App : AppBase, IAppHost
                 ApplyUiLanguage(Settings.UiLanguage);
             }
         };
+
+        // Upstream: initialize theme management.
+        GetService<ThemeService>().Initialize(settingsService);
+
         Settings.IsSystemSpeechSystemExist = isSystemSpeechSystemExist;
         Settings.DiagnosticStartupCount++;
 
