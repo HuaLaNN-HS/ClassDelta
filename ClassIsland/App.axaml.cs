@@ -1031,6 +1031,7 @@ public partial class App : AppBase, IAppHost
         {
             "en-US" => "en-US",
             "zh-CN" => "zh-CN",
+            "zh-Hant" => "zh-Hant",
             _ => "en-US"
         };
 

@@ -18,6 +18,7 @@ public sealed class UiLocalizationService : INotifyPropertyChanged
     public static IReadOnlyList<UiLanguageOption> SupportedLanguages { get; } =
     [
         new("en-US", "English"),
+        new("zh-Hant", "繁體中文"),
     ];
 
     private readonly ResourceManager _resources = new(
@@ -37,7 +38,8 @@ public sealed class UiLocalizationService : INotifyPropertyChanged
         _culture = language switch
         {
             "en-US" => CultureInfo.GetCultureInfo("en-US"),
-            _ => CultureInfo.GetCultureInfo("en-US")
+            "zh-Hant" => CultureInfo.GetCultureInfo("zh-Hant"),
+            _ => CultureInfo.GetCultureInfo("en-US"),
         };
 
         PropertyChanged?.Invoke(
