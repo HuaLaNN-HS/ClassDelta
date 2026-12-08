@@ -551,24 +551,12 @@ public partial class Settings : ObservableRecipient, ILessonControlSettings, INo
             OnPropertyChanged();
         }
     }
-
+    //ClassDelta: Sentry is permanently disabled.
     [JsonIgnore]
     public bool IsSentryEnabled
     {
-        get => GlobalStorageService.GetValue("IsSentryEnabled") is "1" or null;
-        set
-        {
-            try
-            {
-                var envVar = value ? "1" : "0";
-                GlobalStorageService.SetValue("IsSentryEnabled", envVar);
-                OnPropertyChanged();
-            }
-            catch (Exception ex)
-            {
-                IAppHost.GetService<ILogger<Settings>>().LogError(ex, "无法设置 Sentry 启用状态。");
-            }
-        }
+        get => false;
+        set { }
     }
 
     /// <summary>

@@ -298,22 +298,22 @@
     <value />
   </data>
   <data name="delta00060" xml:space="preserve">
-    <value />
+    <value>基本</value>
   </data>
   <data name="delta00061" xml:space="preserve">
-    <value />
+    <value>配置 ClassDelta 的基本設定</value>
   </data>
   <data name="delta00062" xml:space="preserve">
-    <value />
+    <value> 學期開始時間</value>
   </data>
   <data name="delta00063" xml:space="preserve">
-    <value />
+    <value>設定學期首日，該日期將作為多週輪換課表的計算起點及每週的第一天。</value>
   </data>
   <data name="delta00064" xml:space="preserve">
-    <value />
+    <value>匿名使用情況分析</value>
   </data>
   <data name="delta00065" xml:space="preserve">
-    <value />
+    <value>為了確保隱私，我們刪除了原始軟體中的 SentrySDK（它會匿名分析使用數據）。我們不會將你的任何資訊收集到伺服器上，因為我們根本沒有伺服器！你也可以放心離線使用 ClassDelta！</value>
   </data>
   <data name="delta00066" xml:space="preserve">
     <value />

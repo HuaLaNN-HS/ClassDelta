@@ -299,22 +299,28 @@
     <value />
   </data>
   <data name="delta00060" xml:space="preserve">
-    <value />
+    <value>基本</value>
+    <comment>欢迎基本设置页面标题</comment>
   </data>
   <data name="delta00061" xml:space="preserve">
-    <value />
+    <value>配置ClassIsland的基本设置</value>
+    <comment>欢迎基本设置页面描述</comment>
   </data>
   <data name="delta00062" xml:space="preserve">
-    <value />
+    <value>学期开始时间</value>
+    <comment>欢迎基本设置页面学期开始时间设置标题</comment>
   </data>
   <data name="delta00063" xml:space="preserve">
-    <value />
+    <value>设置学期首日，该日期将作为多周轮换课表的计算起点和每周的第一天。</value>
+    <comment>欢迎基本设置页面学期开始时间设置内容</comment>
   </data>
   <data name="delta00064" xml:space="preserve">
-    <value />
+    <value>匿名使用情况分析</value>
+    <comment>欢迎基本设置页一项已废除的设置存根</comment>
   </data>
   <data name="delta00065" xml:space="preserve">
-    <value />
+    <value>本应用将通过 Sentry SDK 收集本应用的使用情况与错误信息，以改进本应用。您的信息会匿名上传，不会包含您的个人信息。您可以自行启用或禁用此功能。</value>
+    <comment>欢迎基本设置页一项已废除的设置存根</comment>
   </data>
   <data name="delta00066" xml:space="preserve">
     <value />

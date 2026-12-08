@@ -2,3 +2,5 @@ Set-ExecutionPolicy -Scope Process Bypass
 .\Sync-Upstream-Enhanced.ps1
 
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Delta-Resx-Lookup.ps1
+
+我正在开发项目HuaLaNN-HS/ClassDelta，确立了以ClassDelta为中心的开发格局。本项目是ClassIsland/ClassIsland的国际化fork，与原版无关系，不想侵权，根据GPL v3 fork出去。你可以浏览branch：dev/misha-preview，与原版对比，了解项目进度，并熟悉根目录明显是人书写的txt文件，并熟悉根目录ps1工具的应用方式，都是前任AI Agent写的。建议按照官方推荐的AGENTS.md行事（位于根目录）。其衍生项目有我名下的ClassGamma（插件市场，未开发），以及Aspirina-0719/Aspirina-Service的多功能自动化bot服务（开发浅）。如果你有疑问，请提出。如果没有，你会继续协助开发。原官方文档：docs.classisland.tech

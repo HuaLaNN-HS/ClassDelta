@@ -6,16 +6,19 @@
              xmlns:views="clr-namespace:ClassIsland.Views"
              xmlns:welcomePages="clr-namespace:ClassIsland.Views.WelcomePages"
              xmlns:controls="clr-namespace:FluentAvalonia.UI.Controls;assembly=FluentAvalonia"
+			 xmlns:loc="clr-namespace:ClassIsland.Services"
              mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
              x:Class="ClassIsland.Views.WelcomePages.GeneralPage">
     <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center"
                 Classes="settings-container animated-intro"
                 DataContext="{Binding RelativeSource={RelativeSource AncestorType=welcomePages:GeneralPage}}"
                 MaxWidth="600">
-        <TextBlock Text="基本" HorizontalAlignment="Center"
+        <TextBlock Text="{loc:Loc delta00060}"
+				   HorizontalAlignment="Center"
                    Margin="0 0 0 4"
                    Theme="{StaticResource SubtitleTextBlockStyle}"/>
-        <TextBlock Text="配置 ClassIsland 的基本设置。" HorizontalAlignment="Center"
+        <TextBlock Text="{loc:Loc delta00061}"
+                   HorizontalAlignment="Center"
                    Margin="0 0 0 8"/>
         
         <controls:FASettingsExpander IconSource="{ci:FluentIconSource &#xE304;}"

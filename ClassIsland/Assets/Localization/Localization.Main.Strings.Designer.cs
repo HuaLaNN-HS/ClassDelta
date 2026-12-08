@@ -19,7 +19,7 @@ namespace ClassIsland.Assets.Localization {
     // class via a tool like ResGen or Visual Studio.
     // To add or remove a member, edit your .ResX file then rerun ResGen
     // with the /str option, or rebuild your VS project.
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     internal class Localization_Main_Strings {
@@ -601,7 +601,7 @@ namespace ClassIsland.Assets.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to 基本.
         /// </summary>
         internal static string delta00060 {
             get {
@@ -610,7 +610,7 @@ namespace ClassIsland.Assets.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to 配置ClassIsland的基本设置.
         /// </summary>
         internal static string delta00061 {
             get {
@@ -619,7 +619,7 @@ namespace ClassIsland.Assets.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to 学期开始时间.
         /// </summary>
         internal static string delta00062 {
             get {
@@ -628,7 +628,7 @@ namespace ClassIsland.Assets.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to 设置学期首日，该日期将作为多周轮换课表的计算起点和每周的第一天。.
         /// </summary>
         internal static string delta00063 {
             get {
@@ -637,7 +637,7 @@ namespace ClassIsland.Assets.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to 匿名使用情况分析.
         /// </summary>
         internal static string delta00064 {
             get {
@@ -646,7 +646,7 @@ namespace ClassIsland.Assets.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to 本应用将通过 Sentry SDK 收集本应用的使用情况与错误信息，以改进本应用。您的信息会匿名上传，不会包含您的个人信息。您可以自行启用或禁用此功能。.
         /// </summary>
         internal static string delta00065 {
             get {

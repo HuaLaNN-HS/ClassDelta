@@ -298,22 +298,22 @@
     <value />
   </data>
   <data name="delta00060" xml:space="preserve">
-    <value />
+    <value>General</value>
   </data>
   <data name="delta00061" xml:space="preserve">
-    <value />
+    <value>Configure the general settings of ClassDelta</value>
   </data>
   <data name="delta00062" xml:space="preserve">
-    <value />
+    <value>Semester Starting Date</value>
   </data>
   <data name="delta00063" xml:space="preserve">
-    <value />
+    <value>Set the first day of your semester. It will be the first day of every week and the start of multi-week schedule cycles.</value>
   </data>
   <data name="delta00064" xml:space="preserve">
-    <value />
+    <value>Anonymous Usage Analytics</value>
   </data>
   <data name="delta00065" xml:space="preserve">
-    <value />
+    <value>To ensure privacy, we deleted the SentrySDK (which analyzes usage data anonymously) of the original software. We do not collect any of your information to our servers since we don't have one! Feel free to use ClassDelta offline too!</value>
   </data>
   <data name="delta00066" xml:space="preserve">
     <value />
